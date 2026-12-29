@@ -96,7 +96,7 @@ dependencies {
         implementation("org.xerial.snappy:snappy-java:1.1.10.13") {
             because("CVE-2026-93451, CVE-2026-108106")
         }
-        implementation("at.yawk.lz4:lz4-java:1.16.0") {
+        implementation("at.yawk.lz4:lz4-java:1.17.0") {
             because("CVE-2026-106451")
         }
     }
